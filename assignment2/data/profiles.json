@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Azamat Mustafin",
+    "email": "251755@astanait.edu.kz",
+    "professionalTitle": "Backend Software Engineer",
+    "biography": "Software Engineering student at Astana IT University focused on Node.js, Express.js, and modular REST API architecture.",
+    "skills": [
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Git"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Aigerim Nurlanova",
+    "email": "aigerim.nurlanova@example.com",
+    "professionalTitle": "Full-Stack Developer",
+    "biography": "Developer building scalable web applications with clean MVC architecture and relational databases.",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Express.js",
+      "PostgreSQL"
+    ]
+  }
+]

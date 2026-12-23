@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "profileId": 1,
+    "name": "Node.js",
+    "level": "Advanced",
+    "category": "Backend"
+  },
+  {
+    "id": 2,
+    "profileId": 1,
+    "name": "Express.js",
+    "level": "Advanced",
+    "category": "Backend"
+  },
+  {
+    "id": 3,
+    "profileId": 1,
+    "name": "JavaScript",
+    "level": "Advanced",
+    "category": "Programming Language"
+  }
+]

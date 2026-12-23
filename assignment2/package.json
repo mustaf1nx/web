@@ -1,0 +1,22 @@
+{
+  "name": "azamat-mustafin-assignment2",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Management System built with Node.js and Express.js using MVC architecture",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mvc",
+    "rest-api",
+    "portfolio"
+  ],
+  "author": "Azamat Mustafin",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
